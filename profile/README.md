@@ -1,11 +1,34 @@
 # VOILAb — Vortex Interaction Laboratory
 
-Research group at the University of Edinburgh working on vortex-dominated
-unsteady flows: free-falling and free-flying bodies, unsteady aerodynamics and
-hydrodynamics, tidal turbines, hydrofoils, and low-order models for
-vortex-dominated flows.
+We work on fluid mechanics in conditions where the forces on a body immersed in
+a fluid arise from the formation of vortical flow structures. We aim to
+understand and, where possible, control the formation, stability and
+interaction of those vortices, drawing inspiration from the fluid mechanics of
+plants and animals to develop new technology.
 
-Website: <https://voilab.eng.ed.ac.uk>
+**School of Engineering, University of Edinburgh** ·
+<https://voilab.eng.ed.ac.uk>
+
+## Research areas
+
+- Aerodynamics
+- Biomechanics — seed and small drone aerodynamics
+- COVID aerodynamics
+- Sail aerodynamics
+- Wind and tidal energy
+
+## People
+
+The group is led by **Prof. Ignazio Maria Viola**, Professor of Fluid Mechanics
+and Bioinspired Engineering. The current roster of research associates, PhD
+students and visiting researchers is maintained at
+<https://voilab.eng.ed.ac.uk/people>.
+
+## Funding
+
+Our work has been supported by the European Research Council (ERC) through the
+*Dandidrone* project, and by the Engineering and Physical Sciences Research
+Council (EPSRC) through the *Morphing Blades* project.
 
 ## Finding our code
 
@@ -13,13 +36,18 @@ Our repositories live both here and in members' personal accounts. Everything
 related to the group is tagged with the topic
 [`voilab`](https://github.com/topics/voilab).
 
-## Repositories here
+## Citing our code
 
-- **vlm-ventilation** — vortex-lattice code for the inception and effect of
-  ventilation on a surface-piercing hydrofoil
-- **Pitching-Airfoil** — potential-flow scripts for a pitching aerofoil
-- **Tidal-turbine-hydrodynamic-model** — unsteady loads, moments and power for
-  a tidal turbine, coupling blade-element momentum, dynamic stall and
-  rotational augmentation
+Most repositories here accompany a publication. **Cite that paper**, named in
+the repository's own README.
 
-<!-- Draft: please edit. Add people, funders, and a citation policy. -->
+Where there is no accompanying paper, cite the repository itself, giving the
+URL together with the release tag or commit hash you used, so that the version
+is identifiable. If you publish results obtained with our code, please state
+which version you used.
+
+## Reuse
+
+Check each repository's licence before reuse. Repositories without an explicit
+licence are, by default, all rights reserved — please contact us rather than
+assume permission.
