@@ -6,14 +6,13 @@ understand and, where possible, control the formation, stability and
 interaction of those vortices, drawing inspiration from the fluid mechanics of
 plants and animals to develop new technology.
 
-**School of Engineering, University of Edinburgh** ·
-<https://voilab.eng.ed.ac.uk>
+Website: <https://vortex-interaction-laboratory.github.io>
 
 ## Research areas
 
 - Aerodynamics
 - Biomechanics — seed and small drone aerodynamics
-- COVID aerodynamics
+- Aerosol virus transmission
 - Sail aerodynamics
 - Wind and tidal energy
 
@@ -22,7 +21,7 @@ plants and animals to develop new technology.
 The group is led by **Prof. Ignazio Maria Viola**, Professor of Fluid Mechanics
 and Bioinspired Engineering. The current roster of research associates, PhD
 students and visiting researchers is maintained at
-<https://voilab.eng.ed.ac.uk/people>.
+<https://vortex-interaction-laboratory.github.io/people/>.
 
 ## Funding
 
